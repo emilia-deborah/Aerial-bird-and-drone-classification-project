@@ -1,0 +1,29 @@
+{
+  "selected_model": "MobileNetV2",
+  "class_names": [
+    "bird",
+    "drone"
+  ],
+  "test_metrics": [
+    {
+      "Model": "Custom CNN",
+      "Accuracy": 0.7348837209302326,
+      "Precision_macro": 0.7336005159388244,
+      "Recall_macro": 0.7229206963249517,
+      "F1_macro": 0.7253781512605042,
+      "Training_time_minutes": 3.2948691765467326
+    },
+    {
+      "Model": "MobileNetV2",
+      "Accuracy": 0.9906976744186047,
+      "Precision_macro": 0.9918699186991871,
+      "Recall_macro": 0.9893617021276595,
+      "F1_macro": 0.9905252952582408,
+      "Training_time_minutes": 2.3549201846122743
+    }
+  ],
+  "training_time_minutes": {
+    "Custom CNN": 3.2948691765467326,
+    "MobileNetV2": 2.3549201846122743
+  }
+}

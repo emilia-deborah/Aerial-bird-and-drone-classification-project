@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+runs/
+aerial_outputs/
+*.pt
+*.keras
+*.h5
+*.zip
